@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Send a message to Bunyan Foundation or find its phone number and email.">
+  <title>Contact | Bunyan Foundation</title>
+  <link rel="icon" href="images/logo.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <img src="images/logo.png" alt="" height="48">
+      <span>
+        Bunyan Foundation
+        <span class="logo-arabic" lang="ar">مؤسسة بنيان للتنمية والتعليم</span>
+      </span>
+    </a>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="current">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Contact Bunyan Foundation</h1>
+      <p class="hero-tagline">Questions about a program, volunteering or a partnership? Send a message and the team will reply.</p>
+    </section>
+
+    <div class="section two-columns">
+      <section>
+        <h2>Send a message</h2>
+        <form id="contact-form" action="#" method="post" novalidate>
+          <div class="form-row">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name">
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email">
+          </div>
+          <div class="form-row">
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject">
+              <option value="">Choose a topic</option>
+              <option>Volunteering</option>
+              <option>Donation</option>
+              <option>Partnership</option>
+              <option>Education programs</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6"></textarea>
+          </div>
+          <button type="submit" class="button">Send message</button>
+          <p id="form-message" class="form-message" role="status"></p>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Find us</h2>
+        <address>
+          <p><strong>Address:</strong><br>Executive Office, Baghdad, Iraq</p>
+          <p><strong>Phone:</strong><br><a href="tel:+9647877717757">+964 787 771 7757</a></p>
+          <p><strong>Email:</strong><br><a href="mailto:info@bunyanfoundation.org">info@bunyanfoundation.org</a></p>
+          <p><strong>Executive Office:</strong><br><a href="mailto:Hasan.a@bunyanfoundation.org">Hasan.a@bunyanfoundation.org</a></p>
+          <p><strong>Website:</strong><br><a href="https://bunyanfoundation.org">bunyanfoundation.org</a></p>
+        </address>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Student educational project — not the official website of Bunyan Foundation.</p>
+    <p>&copy; 2026 Web Page Design student project. Facts from the <a href="https://bunyanfoundation.org">official Bunyan Foundation website</a>.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
